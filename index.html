@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio Lumière — Sites internet, print, vidéo et mariage</title>
+  <meta name="description" content="Création de sites vitrines et boutiques en ligne, cartes de visite et flyers, vidéos promotionnelles et reportages photo et vidéo de mariage. Devis gratuit sous 24 h.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Studio Lumière — Sites internet, print, vidéo et mariage">
+  <meta property="og:description" content="Un seul interlocuteur pour votre site, vos imprimés, vos vidéos et votre mariage.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80">
+  <meta name="theme-color" content="#0f2a2e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230f2a2e'/%3E%3Ccircle cx='19' cy='13' r='6' fill='%23ee6a3f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="header" id="header">
+    <div class="wrap header__in">
+      <a class="brand" href="index.html" aria-label="Studio Lumière, accueil">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="19" cy="13" r="6" fill="#ee6a3f"/></svg>
+        <span class="brand__name">Studio Lumière</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="services.html">Services et tarifs</a>
+        <a href="mariage.html">Mariage</a>
+        <a href="index.html#realisations">Réalisations</a>
+        <a href="contact.html" class="btn btn--safe">Demander un devis</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Héros « lecteur » : quatre métiers, quatre plans -->
+    <section class="player" id="player" aria-label="Présentation">
+      <div class="player__media">
+        <div class="player__slide is-active" data-video="assets/videos/hero-web.mp4">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=2000&q=80" alt="">
+        </div>
+        <div class="player__slide" data-video="assets/videos/hero-print.mp4">
+          <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=2000&q=80" alt="" loading="lazy">
+        </div>
+        <div class="player__slide" data-video="assets/videos/hero-video.mp4">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=2000&q=80" alt="" loading="lazy">
+        </div>
+        <div class="player__slide" data-video="assets/videos/hero-mariage.mp4">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=80" alt="" loading="lazy">
+        </div>
+      </div>
+
+      <div class="player__ctrl">
+        <span class="rec" aria-hidden="true"></span>
+        <span id="timecode" aria-hidden="true">00:00:00:00</span>
+        <button class="player__pause" id="playerPause" aria-label="Mettre le défilement en pause" aria-pressed="false">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+        </button>
+      </div>
+
+      <div class="wrap player__body">
+        <h1 class="player__title">
+          <span class="fixed">Je fabrique</span>
+          <span class="player__swap" aria-live="polite">
+            <span class="is-active">des sites qui vendent.</span>
+            <span>des cartes qu'on garde.</span>
+            <span>des films qui font venir.</span>
+            <span>le film de votre mariage.</span>
+          </span>
+        </h1>
+
+        <div class="player__row">
+          <div>
+            <p class="player__lead">Sites internet, boutiques en ligne, cartes de visite, flyers, vidéos promotionnelles et reportages de mariage. Un seul interlocuteur, du devis à la livraison.</p>
+            <div class="player__actions">
+              <a class="btn btn--safe" href="contact.html">Demander un devis gratuit</a>
+              <a class="btn btn--line" href="#realisations">Voir les réalisations</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapters" role="tablist" aria-label="Choisir un métier">
+          <button class="chapter is-active" role="tab" aria-selected="true"><i></i><b>Sites et boutiques</b><small>00:00</small></button>
+          <button class="chapter" role="tab" aria-selected="false"><i></i><b>Cartes et flyers</b><small>00:06</small></button>
+          <button class="chapter" role="tab" aria-selected="false"><i></i><b>Vidéos promo</b><small>00:12</small></button>
+          <button class="chapter" role="tab" aria-selected="false"><i></i><b>Mariages</b><small>00:18</small></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Présentation -->
+    <section class="section">
+      <div class="wrap intro">
+        <div>
+          <p class="intro__text">Votre site, vos cartes de visite, votre vidéo de lancement : <em>d'habitude, trois prestataires et trois styles différents.</em> Ici, une seule personne s'occupe de tout, et votre image reste cohérente partout où on la voit.</p>
+          <ul class="facts">
+            <li><span>Devis détaillé</span><span>sous 24 h, gratuit</span></li>
+            <li><span>Paiement</span><span>en 3 fois sans frais</span></li>
+            <li><span>Déplacements</span><span>partout en France</span></li>
+            <li><span>Après livraison</span><span>vos fichiers vous appartiennent</span></li>
+          </ul>
+        </div>
+        <figure class="intro__portrait">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80" alt="Le fondateur du studio, appareil photo en main" loading="lazy">
+          <figcaption>Photographe, vidéaste et développeur web. Remplacez cette photo par votre portrait.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" style="padding-top:0" aria-labelledby="t-services">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="t-services">Ce que je réalise pour vous</h2>
+          <p class="muted">Chaque prestation se commande seule ou en pack. Les prix de départ sont indiqués ; le devis précise tout avant de commencer.</p>
+        </div>
+        <ul class="index" id="index">
+          <li class="index__item">
+            <a href="services.html#web" data-preview="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80">
+              <h3>Sites vitrines et boutiques en ligne</h3>
+              <p>Un site rapide, bien référencé sur Google, que vous mettez à jour vous-même.</p>
+              <span class="index__price">dès 690 €<small>boutique dès 1 490 €</small></span>
+              <span class="index__thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></span>
+            </a>
+          </li>
+          <li class="index__item">
+            <a href="services.html#print" data-preview="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=700&q=80">
+              <h3>Cartes de visite, flyers et affiches</h3>
+              <p>Création graphique, papiers épais, dorure ou vernis, impression et livraison incluses.</p>
+              <span class="index__price">dès 90 €<small>250 cartes imprimées</small></span>
+              <span class="index__thumb"><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></span>
+            </a>
+          </li>
+          <li class="index__item">
+            <a href="services.html#video" data-preview="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=80">
+              <h3>Vidéos promotionnelles</h3>
+              <p>Tournage, montage, musique et sous-titres. Livrées en formats Reels, TikTok et YouTube.</p>
+              <span class="index__price">dès 450 €<small>vidéo de 30 à 60 s</small></span>
+              <span class="index__thumb"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></span>
+            </a>
+          </li>
+          <li class="index__item">
+            <a href="mariage.html" data-preview="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=80">
+              <h3>Mariages en photo et en vidéo</h3>
+              <p>Des préparatifs à la première danse, un reportage discret et un film monté comme au cinéma.</p>
+              <span class="index__price">dès 890 €<small>3 packs au choix</small></span>
+              <span class="index__thumb"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="preview" id="preview" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <!-- Réalisations : bande de film -->
+    <section class="section on-dark" id="realisations" aria-labelledby="t-work">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="t-work">Réalisations récentes</h2>
+          <div style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap">
+            <p class="muted" style="max-width:24em">Faites défiler la pellicule. Chaque projet indique ce qui a été livré et ce que ça a changé pour le client.</p>
+            <div class="strip__nav">
+              <button class="round" id="stripPrev" aria-label="Projet précédent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button class="round" id="stripNext" aria-label="Projet suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <div class="strip">
+          <div class="strip__track" id="strip" tabindex="0" aria-label="Réalisations, défilement horizontal">
+            <figure class="frame">
+              <div class="frame__img"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=75" alt="Salle d'un restaurant" loading="lazy"></div>
+              <figcaption><h3>Restaurant Le Comptoir</h3><p>Vidéo promo de 45 s et site avec réservation en ligne. Les réservations du week-end sont passées par le site dès le premier mois.</p><span class="tag">Vidéo et site vitrine</span></figcaption>
+            </figure>
+            <figure class="frame">
+              <div class="frame__img"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=75" alt="Boutique de vêtements" loading="lazy"></div>
+              <figcaption><h3>Maison Inès, prêt-à-porter</h3><p>Boutique en ligne de 120 produits, photos packshot et paiement en plusieurs fois.</p><span class="tag">Boutique en ligne</span></figcaption>
+            </figure>
+            <figure class="frame">
+              <div class="frame__img"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=75" alt="Cérémonie de mariage en plein air" loading="lazy"></div>
+              <figcaption><h3>Sarah et Yanis</h3><p>Reportage de 10 h, film de 9 minutes et album 30 × 30 cm.</p><span class="tag">Mariage, pack Prestige</span></figcaption>
+            </figure>
+            <figure class="frame">
+              <div class="frame__img"><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=75" alt="Création d'une identité visuelle" loading="lazy"></div>
+              <figcaption><h3>Atelier Bois Brut</h3><p>Logo, cartes de visite en papier coton 600 g et flyers pour les salons.</p><span class="tag">Identité et print</span></figcaption>
+            </figure>
+            <figure class="frame">
+              <div class="frame__img"><img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=75" alt="Tournage avec une caméra cinéma" loading="lazy"></div>
+              <figcaption><h3>Lancement Kova Sport</h3><p>Film de lancement et 6 déclinaisons verticales pour Instagram et TikTok.</p><span class="tag">Vidéo promotionnelle</span></figcaption>
+            </figure>
+            <figure class="frame">
+              <div class="frame__img"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=75" alt="Site internet affiché sur un ordinateur" loading="lazy"></div>
+              <figcaption><h3>Cabinet Morel, architectes</h3><p>Site vitrine bilingue avec portfolio de projets, premier sur Google pour leur ville.</p><span class="tag">Site vitrine</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showreel -->
+    <section class="section on-dark" style="padding-top:0" aria-labelledby="t-reel">
+      <div class="wrap">
+        <h2 id="t-reel" style="margin-bottom:clamp(32px,4vw,56px)">Le showreel</h2>
+        <div class="reel">
+          <div class="reel__screen" id="reelScreen">
+            <video id="reel" preload="none" playsinline poster="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1600&q=80">
+              <source src="assets/videos/showreel.mp4" type="video/mp4">
+            </video>
+            <button class="reel__play" id="reelPlay" aria-label="Lire le showreel">
+              <span><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Lire le showreel, 1 min 30</span>
+            </button>
+          </div>
+          <ol class="reel__list">
+            <li><button data-time="0"><time>00:00</time><span><b>Restaurant Le Comptoir</b><small>Promo pour les réseaux sociaux</small></span></button></li>
+            <li><button data-time="24"><time>00:24</time><span><b>Kova Sport</b><small>Film de lancement produit</small></span></button></li>
+            <li><button data-time="48"><time>00:48</time><span><b>Sarah et Yanis</b><small>Extrait du film de mariage</small></span></button></li>
+            <li><button data-time="70"><time>01:10</time><span><b>Atelier Bois Brut</b><small>Portrait d'artisan</small></span></button></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mariage -->
+    <section class="split" aria-labelledby="t-wed">
+      <div class="split__img"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1400&q=80" alt="Mariés tenant leur bouquet" loading="lazy"></div>
+      <div class="split__text">
+        <h2 id="t-wed">Votre mariage, en photo et en film.</h2>
+        <p class="lead">Je suis là des préparatifs à la soirée, sans mise en scène forcée. Vous recevez un aperçu sous 72 h, les photos sous 4 semaines et le film sous 8 semaines.</p>
+        <p class="muted">Trois packs de 890 € à 2 490 €, avec drone, album et séance couple en option.</p>
+        <a class="btn btn--safe" href="mariage.html">Voir les packs mariage</a>
+      </div>
+    </section>
+
+    <!-- Méthode -->
+    <section class="section" aria-labelledby="t-steps">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="t-steps">Comment ça se passe</h2>
+          <p class="muted">Vous savez à chaque étape ce qui est fait, ce qui reste et ce que ça coûte.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>On en parle</h3><p>Un appel de 20 minutes pour comprendre votre activité, vos clients et votre budget.</p></li>
+          <li><h3>Vous recevez le devis</h3><p>Sous 24 h, avec le détail de chaque livrable et le planning. Rien ne commence sans votre accord.</p></li>
+          <li><h3>Je crée, vous validez</h3><p>Maquettes, premiers montages ou épreuves : deux séries de retouches sont incluses.</p></li>
+          <li><h3>Vous recevez tout</h3><p>Site en ligne, fichiers d'impression, vidéos aux bons formats. Je reste joignable ensuite.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Avis -->
+    <section class="section" style="padding-top:0" aria-labelledby="t-quotes">
+      <div class="wrap">
+        <h2 id="t-quotes" class="sr-only">Avis clients</h2>
+        <div class="quotes">
+          <blockquote class="quote">
+            <p>« On a regardé le film de notre mariage dix fois la première semaine. Il a filmé des moments qu'on n'avait même pas vus passer. »</p>
+            <footer><b>Sarah et Yanis</b>, mariés en juin</footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>« La boutique a été vendue le jour de sa mise en ligne. Et je sais la modifier toute seule. »</p>
+            <footer><b>Inès B.</b>, créatrice de bijoux</footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>« Les clients nous parlent de la vidéo en arrivant au restaurant. »</p>
+            <footer><b>Karim L.</b>, restaurateur</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appel final -->
+    <section class="section cta" aria-labelledby="t-cta">
+      <div class="wrap cta__in">
+        <h2 id="t-cta">Un projet&nbsp;? Parlons-en.</h2>
+        <div>
+          <div class="cta__contact">
+            <a href="tel:+33600000000">06 00 00 00 00</a>
+            <a href="mailto:contact@studio-lumiere.fr">contact@studio-lumiere.fr</a>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--ink" href="contact.html">Demander un devis</a>
+            <a class="btn btn--line" href="https://wa.me/33600000000" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="19" cy="13" r="6" fill="#ee6a3f"/></svg><span class="brand__name">Studio Lumière</span></a>
+          <p class="muted" style="margin-top:16px;max-width:22em">Sites internet, print, vidéo et mariage. Basé en France, disponible partout.</p>
+          <div class="socials">
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.3-9.7a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM16.8 1H7.2A6.2 6.2 0 0 0 1 7.2v9.6A6.2 6.2 0 0 0 7.2 23h9.6a6.2 6.2 0 0 0 6.2-6.2V7.2A6.2 6.2 0 0 0 16.8 1zm4.3 15.8a4.3 4.3 0 0 1-4.3 4.3H7.2a4.3 4.3 0 0 1-4.3-4.3V7.2a4.3 4.3 0 0 1 4.3-4.3h9.6a4.3 4.3 0 0 1 4.3 4.3z"/></svg></a>
+            <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 1 1-2-2.8V9.5a6.3 6.3 0 1 0 5.4 6.2v-7a8.2 8.2 0 0 0 4.8 1.5V6.8z"/></svg></a>
+            <a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul>
+            <li><a href="services.html#web">Sites vitrines</a></li>
+            <li><a href="services.html#boutique">Boutiques en ligne</a></li>
+            <li><a href="services.html#print">Cartes et flyers</a></li>
+            <li><a href="services.html#video">Vidéos promotionnelles</a></li>
+            <li><a href="mariage.html">Mariages</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+33600000000">06 00 00 00 00</a></li>
+            <li><a href="mailto:contact@studio-lumiere.fr">contact@studio-lumiere.fr</a></li>
+            <li><a href="https://wa.me/33600000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Informations</h2>
+          <ul>
+            <li><a href="contact.html">Demander un devis</a></li>
+            <li><a href="mentions-legales.html">Mentions légales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year></span> Studio Lumière</span>
+        <span>Site conçu et réalisé par le studio</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
