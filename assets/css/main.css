@@ -125,6 +125,7 @@ p { margin: 0 0 1em; }
 .player::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
+    linear-gradient(90deg, rgba(15,42,46,.78) 0%, rgba(15,42,46,.35) 55%, rgba(15,42,46,0) 80%),
     linear-gradient(to top, rgba(15,42,46,.96) 0%, rgba(15,42,46,.55) 38%, rgba(15,42,46,.15) 70%, rgba(15,42,46,.45) 100%);
 }
 .player__body { padding-bottom: clamp(28px, 5vh, 56px); padding-top: 140px; }
