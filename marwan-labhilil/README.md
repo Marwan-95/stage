@@ -1,0 +1,67 @@
+# Site book de Marwan Labhilil
+
+Site d'une seule page pour les directeurs de casting, réalisateurs et agents :
+bande démo, fiche technique (mensurations), photos, parcours classé par type de travail,
+réalisation, voix off et contact.
+
+Site statique (HTML, CSS, JavaScript), sans compilation. Les polices sont dans `assets/fonts/`
+(aucun appel à Google Fonts), et la vidéo YouTube ne se charge qu'au clic.
+
+## Fichiers
+
+| Fichier                                 | Contenu                                         |
+|-----------------------------------------|-------------------------------------------------|
+| `index.html`                            | Tout le texte du site                           |
+| `assets/css/site.css`                   | Mise en page et couleurs                        |
+| `assets/js/site.js`                     | Lecteur vidéo, agrandissement des photos        |
+| `assets/img/`                           | Photos (portrait, en pied, profil) et image de partage |
+| `assets/docs/CV-Marwan-Labhilil-2026.pdf` | CV téléchargeable                             |
+
+## Aperçu sur ton ordinateur
+
+```bash
+cd marwan-labhilil
+python3 -m http.server 8000   # puis ouvrir http://localhost:8000
+```
+
+## Ajouter une expérience
+
+Dans `index.html`, section « Parcours », copie un bloc `<li class="cr">` dans la bonne catégorie
+et change la date, le titre, la description et le rôle :
+
+```html
+<li class="cr">
+  <p class="cr-date">Mars 2027</p>
+  <div class="cr-main">
+    <h4>Titre du projet</h4>
+    <p>Court-métrage réalisé par …</p>
+  </div>
+  <p class="cr-role">Rôle</p>
+</li>
+```
+
+Pense à mettre à jour le chiffre dans les étiquettes en haut du parcours (`Acteur <b>2</b>`, etc.).
+
+Chaque type de travail a sa couleur de ruban : `c-role` (acteur, jaune), `c-fig` (figuration, orange),
+`c-sil` (silhouette, blanc), `c-pub` (publicité, rose), `c-tv` (télévision, bleu), `c-web` (web, vert),
+`c-theatre` (théâtre, violet), `c-real` (réalisation, rouge), `c-voix` (voix off, turquoise).
+Pour créer une catégorie « Silhouette » à part, copie une `<section class="cat …">` entière et donne-lui
+la classe `c-sil`.
+
+## Changer une photo
+
+Remplace les fichiers de `assets/img/` en gardant les mêmes noms (format WebP, 1086 × 1448 px pour
+la grande version, 600 × 800 px pour la version `-600`). Pour convertir une photo :
+
+```bash
+python3 -c "from PIL import Image; im=Image.open('photo.jpg').convert('RGB'); im.resize((1086,1448)).save('portrait.webp', quality=80); im.resize((600,800)).save('portrait-600.webp', quality=80)"
+```
+
+## Mise en ligne
+
+Hébergement gratuit : dépose le dossier `marwan-labhilil` tel quel sur Netlify (glisser-déposer sur
+app.netlify.com/drop), Vercel ou GitHub Pages. Une fois l'adresse connue (par exemple
+`https://marwan-labhilil.fr`), remplace dans `index.html` la ligne
+`<meta property="og:image" content="assets/img/partage.jpg">` par l'adresse complète
+(`https://marwan-labhilil.fr/assets/img/partage.jpg`) pour que la photo s'affiche quand le lien est
+partagé sur WhatsApp, Instagram ou par e-mail.

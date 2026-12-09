@@ -1,5 +1,8 @@
 # Studio Lumière — site vitrine
 
+> Ce dépôt contient aussi le site book de Marwan Labhilil, dans le dossier
+> [`marwan-labhilil/`](marwan-labhilil/README.md).
+
 Site vitrine pour un studio créatif : sites vitrines et boutiques en ligne, cartes de visite et flyers,
 vidéos promotionnelles, reportages photo et vidéo de mariage.
 
