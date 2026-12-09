@@ -64,9 +64,10 @@ python3 -c "from PIL import Image; im=Image.open('photo.jpg').convert('RGB'); im
 
 ## Mise en ligne
 
-Hébergement gratuit : dépose le dossier `marwan-labhilil` tel quel sur Netlify (glisser-déposer sur
-app.netlify.com/drop), Vercel ou GitHub Pages. Une fois l'adresse connue (par exemple
-`https://marwan-labhilil.fr`), remplace dans `index.html` la ligne
-`<meta property="og:image" content="assets/img/partage.jpg">` par l'adresse complète
-(`https://marwan-labhilil.fr/assets/img/partage.jpg`) pour que la photo s'affiche quand le lien est
-partagé sur WhatsApp, Instagram ou par e-mail.
+Le site est publié sur Netlify : **https://marwanlabhilil.netlify.app** (projet `marwanlabhilil`).
+
+Pour le mettre à jour : dans Netlify, onglet **Deploys**, glisser le dossier du site (celui qui contient
+`index.html`) dans la zone de dépôt. L'adresse ne change pas.
+
+`robots.txt` et `sitemap.xml` indiquent à Google la page et les photos à référencer. Si l'adresse change
+un jour (nom de domaine personnel), remplacer `https://marwanlabhilil.netlify.app` dans `index.html`, `robots.txt` et `sitemap.xml`.
