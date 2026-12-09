@@ -71,3 +71,6 @@ Pour le mettre à jour : dans Netlify, onglet **Deploys**, glisser le dossier du
 
 `robots.txt` et `sitemap.xml` indiquent à Google la page et les photos à référencer. Si l'adresse change
 un jour (nom de domaine personnel), remplacer `https://marwanlabhilil.netlify.app` dans `index.html`, `robots.txt` et `sitemap.xml`.
+
+`google9b40a4b95367cd8f.html` prouve à Google Search Console que le site appartient à Marwan. Il doit rester
+à la racine, à côté de `index.html` (pas dans `assets`), sinon la propriété n'est plus validée.
