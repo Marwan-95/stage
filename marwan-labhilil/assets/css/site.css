@@ -257,11 +257,15 @@ a.tape:hover { filter: brightness(1.08); transform: rotate(0deg) translateY(-1px
 }
 
 /* Téléphones */
-@media (max-width: 760px) {
+/* En-tête compact : le menu défile et s'estompe à droite au lieu d'être coupé */
+@media (max-width: 920px) {
   .top { gap: 12px; }
   .top-name { font-size: 20px; }
   .top-nav a { padding: 0 10px; font-size: 14px; }
-  .top-nav { -webkit-mask-image: linear-gradient(to right, #000 80%, transparent); mask-image: linear-gradient(to right, #000 80%, transparent); }
+  .top-nav { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
+}
+
+@media (max-width: 760px) {
   .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .hero-photo { grid-column: 1; grid-row: 1; aspect-ratio: 4 / 5; max-height: 74svh; }
   .hero-photo img { -webkit-mask-image: linear-gradient(to top, transparent, #000 30%); mask-image: linear-gradient(to top, transparent, #000 30%); }
