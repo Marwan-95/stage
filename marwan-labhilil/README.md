@@ -50,6 +50,11 @@ la classe `c-sil`.
 
 ## Changer une photo
 
+Photos actuelles : `portrait`, `en-pied`, `profil` (fond gris), `blanc-face`, `blanc-sourire`,
+`blanc-profil`, `blanc-en-pied` (fond blanc), `plateau` (tournage, noir et blanc) et `naturel`.
+Les photos fond blanc, plateau et naturel ont été recadrées et corrigées (lumière, couleurs, netteté),
+sans retouche du visage.
+
 Remplace les fichiers de `assets/img/` en gardant les mêmes noms (format WebP, 1086 × 1448 px pour
 la grande version, 600 × 800 px pour la version `-600`). Pour convertir une photo :
 
