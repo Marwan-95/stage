@@ -33,6 +33,23 @@
     lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
   }
 
+  // Aperçu sur claude.ai : le CV passe par l'enregistrement de fichiers de l'aperçu.
+  // Sur le vrai site, window.claude n'existe pas et le lien télécharge normalement.
+  if (window.claude && typeof window.claude.use === 'function') {
+    window.claude.use('downloads').then((dl) => {
+      if (!dl) return;
+      for (const a of document.querySelectorAll('a[download]')) {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          const href = a.getAttribute('href');
+          fetch(href).then((r) => r.blob())
+            .then((blob) => dl.save({ filename: href.split('/').pop(), data: blob }))
+            .catch(() => {});
+        });
+      }
+    }).catch(() => {});
+  }
+
   // Voix off : forme d'onde dessinée.
   const wave = document.querySelector('.wave');
   if (wave) {
